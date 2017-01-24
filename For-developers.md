@@ -3,10 +3,10 @@
 
 You should only push changes to GitHub if you are very sure they are OK, because you might otherwise break code of other people. For larger things, create a new branch. For smaller things, do the following
 
-change1 -> local commit
-change2 -> local commit
-...
-changeX -> local commit
+* change1 -> local commit
+* change2 -> local commit
+* ...
+* changeX -> local commit
 
 If you are done, run a local check (in RStudio, run check, this will rebuild the package, vignette, and run unit tests)
 
