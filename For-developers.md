@@ -35,6 +35,10 @@ If everything is fine, push to GitHub
 
 -> this will trigger the Travis-CI checks, which will again re-build the package, vignette, and run unit tests on Linux with different R versions. Check if your changes break anything here https://travis-ci.org/florianhartig/BayesianTools
 
-===
+# CRAN release
 
-For CRAN commits run additional CRAN checklist
+- update version number, date, news file
+- run local tests
+- push and check Travis CI
+- build and check winbuilder
+- submit
