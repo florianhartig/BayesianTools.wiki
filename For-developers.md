@@ -37,6 +37,7 @@ If everything is fine, push to GitHub
 
 # CRAN release
 
+- check possible open problems at https://cran.r-project.org/web/checks/check_results_BayesianTools.html
 - update version number, date, news file
 - run local tests
 - push and check Travis CI
