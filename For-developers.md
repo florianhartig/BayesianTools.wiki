@@ -2,9 +2,11 @@
 
 **Branching conventions**
 
-* Every new CRAN release gets a new branch called development_x.x.x , corresponding to the CRAN release
-* Substantial new features can get an independent branch
+* Development takes place in the development branch
+* Substantial new features are branched from the developtment branch
+* Every new CRAN release is merged from the development branch to master
 * Bugfixes should be done in master, and then be merged into the branches 
+* We want to roughly follow this Git Flow sheme: https://leanpub.com/git-flow/read
 
 **Version numbering** is x.x.x.x
 
