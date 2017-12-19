@@ -1,6 +1,12 @@
 # Versions, tags and documentation of news
 
-Version numbering is x.x.x.x
+**Branching conventions**
+
+* Every new CRAN release gets a new branch called development_x.x.x , corresponding to the CRAN release
+* Substantial new features can get an independent branch
+* Bugfixes should be done in master, and then be merged into the branches 
+
+**Version numbering** is x.x.x.x
 
 * last number is internal, and will be used when a new capability is introduced. Create a new pre-release, as in https://github.com/florianhartig/BayesianTools/releases/tag/v0.1.0.2 and document the same text in news.md under the section for the next CRAN release (see next)
 
