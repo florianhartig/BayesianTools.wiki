@@ -3,7 +3,7 @@
 **Branching conventions**
 
 * Development takes place in the development branch
-* Substantial new features are branched from the developtment branch
+* Substantial new features are branched from the development branch
 * Every new CRAN release is merged from the development branch to master
 * Bugfixes should be done in master, and then be merged into the branches 
 * We want to roughly follow this Git Flow sheme: https://leanpub.com/git-flow/read
