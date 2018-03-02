@@ -7,6 +7,7 @@
 * Every new CRAN release is merged from the development branch to master
 * Bugfixes should be done in master, and then be merged into the branches 
 * We want to roughly follow this Git Flow sheme: https://leanpub.com/git-flow/read
+* A nice visualization of this workflow: https://veerasundar.com/blog/2018/03/gitflow-animated/
 
 **Version numbering** is x.x.x.x
 
